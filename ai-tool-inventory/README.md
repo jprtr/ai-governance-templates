@@ -10,7 +10,7 @@ It's built to answer the audit request that is becoming common:
 - `README.md`: this guide
 - `AI-Tool-Inventory-Template.xlsx`: the working spreadsheet (Instructions, Inventory, Example, Discovery log, Risk rules)
 
-**Version:** 1.0 (December 2026)
+**Version:** 1.1 (December 2026). See the [changelog](CHANGELOG.md).
 **License:** CC BY 4.0. Free to use, adapt and share with attribution.
 
 ---
@@ -107,12 +107,12 @@ A starting map for audit conversations. Confirm control identifiers against the 
 |---|---|---|---|---|
 | Inventory exists and is maintained | CC2.1, CC3.2 | A.5.9 | A.4.2 | GOVERN 1.6 |
 | Ownership assigned | CC1.3 | A.5.2 | A.3.2 | GOVERN 2.1 |
-| Data access understood and classified | CC6.1, C1.1 | A.5.12, A.8.11, A.8.12 | A.7 | MAP 4.1 |
+| Data access understood and classified | CC6.1, C1.1 | A.5.12, A.8.11, A.8.12 | A.4.3 | MAP 4.2, MEASURE 2.10 |
 | Access and permissions controlled | CC6.1–CC6.3 | A.5.15, A.5.18 | A.9.2 | GOVERN 1.4 |
 | Third-party / vendor terms | CC9.2 | A.5.19–A.5.23 | A.10.2, A.10.3 | GOVERN 6.1, MANAGE 3.1 |
-| Monitoring and logging | CC7.2 | A.8.15, A.8.16 | A.6.2.6 | MEASURE 2.4 |
+| Monitoring and logging | CC7.2 | A.8.15, A.8.16 | A.6.2.6, A.6.2.8 | MEASURE 2.4 |
 | Approval and change control | CC8.1 | A.8.32 | A.6.2 | GOVERN 1.4 |
-| Acceptable-use policy | CC2.2 | A.5.10 | A.2.2, A.9.4 | GOVERN 1.1, GOVERN 1.2 |
+| Acceptable-use policy | CC2.2 | A.5.10 | A.2.2, A.9.4 | GOVERN 1.2, GOVERN 3.2 |
 
 ---
 
@@ -126,4 +126,4 @@ A starting map for audit conversations. Confirm control identifiers against the 
 
 ---
 
-*Version 1.0 · CC BY 4.0*
+*Version 1.1 · CC BY 4.0*
