@@ -8,9 +8,9 @@ It's built to answer the audit request that is becoming common:
 
 **Files**
 - `README.md`: this guide
-- `AI-Tool-Inventory-Template.xlsx`: the working spreadsheet (Instructions, Inventory, Example, Discovery log, Risk rules)
+- `AI-Tool-Inventory-Template.xlsx`: the working spreadsheet (Instructions, Inventory, Example, Discovery log, Risk rules, Framework mapping)
 
-**Version:** 1.1 (December 2026). See the [changelog](CHANGELOG.md).
+**Version:** 1.2 (December 2026). See the [changelog](CHANGELOG.md).
 **License:** CC BY 4.0. Free to use, adapt and share with attribution.
 
 ---
@@ -105,14 +105,46 @@ A starting map for audit conversations. Confirm control identifiers against the 
 
 | Requirement | SOC 2 (2017 TSC) | ISO/IEC 27001:2022 | ISO/IEC 42001:2023 | NIST AI RMF 1.0 |
 |---|---|---|---|---|
-| Inventory exists and is maintained | CC2.1, CC3.2 | A.5.9 | A.4.2 | GOVERN 1.6 |
-| Ownership assigned | CC1.3 | A.5.2 | A.3.2 | GOVERN 2.1 |
-| Data access understood and classified | CC6.1, C1.1 | A.5.12, A.8.11, A.8.12 | A.4.3 | MAP 4.2, MEASURE 2.10 |
-| Access and permissions controlled | CC6.1–CC6.3 | A.5.15, A.5.18 | A.9.2 | GOVERN 1.4 |
+| Inventory exists and is maintained | CC2.1, CC6.1 | A.5.9 | A.4.2–A.4.6 | GOVERN 1.6 |
+| Ownership assigned | CC1.3 | A.5.2, A.5.9 | A.3.2 | GOVERN 2.1 |
+| Risk tier assigned and reviewed | CC3.2 | Clauses 6.1.2, 8.2 | Clauses 6.1.2, 8.2 | GOVERN 1.3, GOVERN 1.5 |
+| Data access understood and classified | CC2.1, C1.1 | A.5.12 | A.4.3 | MEASURE 2.10 |
+| Access and permissions controlled | CC6.1–CC6.3 | A.5.15, A.5.18, A.8.3, A.8.5 | A.9.2 | MAP 4.2 |
+| Data leaving the organization limited | CC6.7 | A.5.14, A.8.12 | A.9.2 | MAP 4.2 |
+| Tool actions limited and overseen | CC6.3 | A.5.3, A.5.15 | A.9.3 | GOVERN 3.2, MAP 3.5 |
 | Third-party / vendor terms | CC9.2 | A.5.19–A.5.23 | A.10.2, A.10.3 | GOVERN 6.1, MANAGE 3.1 |
 | Monitoring and logging | CC7.2 | A.8.15, A.8.16 | A.6.2.6, A.6.2.8 | MEASURE 2.4 |
-| Approval and change control | CC8.1 | A.8.32 | A.6.2 | GOVERN 1.4 |
-| Acceptable-use policy | CC2.2 | A.5.10 | A.2.2, A.9.4 | GOVERN 1.2, GOVERN 3.2 |
+| Approval and change control | CC8.1 | A.8.32 | A.6.2.5, A.6.2.6 | MANAGE 1.1, MANAGE 4.1 |
+| Acceptable-use policy | CC2.2, CC5.3 | A.5.10 | A.2.2, A.9.2, A.9.4 | GOVERN 1.2, GOVERN 3.2 |
+| Retired tools removed | CC6.2, CC6.3 | A.5.18, A.8.10 | A.6.2.6 | GOVERN 1.7 |
+
+### Why each one is mapped
+
+- **Inventory exists and is maintained:** The 2022 points of focus for CC2.1 and CC6.1 cover keeping records of system components and an inventory of information assets. GOVERN 1.6 is the NIST outcome for inventorying AI systems.
+- **Ownership assigned:** All four cover assigned roles and responsibilities. A.5.9 also asks for asset owners.
+- **Risk tier assigned and reviewed:** Tiering is a risk assessment. The ISO requirements are in the main clauses, not Annex A.
+- **Data access understood and classified:** These cover classifying information and recording the data an AI system uses. MEASURE 2.10 covers privacy risk. C1.1 applies only if confidentiality is in the SOC 2 scope.
+- **Access and permissions controlled:** These cover granting, limiting and removing access, and signing in securely. A.9.2 and MAP 4.2 are broader: responsible-use processes and documented risk controls.
+- **Data leaving the organization limited:** CC6.7 and A.8.12 cover data loss prevention. The two AI frameworks have no direct equivalent, so these are the closest fit.
+- **Tool actions limited and overseen:** This is for tools that can send, write or run code. The NIST outcomes cover human oversight. CC6.3 and A.5.3 cover least privilege and separation of duties.
+- **Third-party / vendor terms:** All four cover supplier risk and responsibilities.
+- **Monitoring and logging:** These cover logs, monitoring for anomalies, and watching AI systems in production.
+- **Approval and change control:** MANAGE 1.1 is the decision to go ahead with a system. MANAGE 4.1 includes change management after deployment.
+- **Acceptable-use policy:** CC5.3 covers setting expectations through policy, and CC2.2 covers communicating them.
+- **Retired tools removed:** These cover removing access and deleting data. GOVERN 1.7 covers decommissioning AI systems.
+
+### How this was checked
+
+Last checked December 22, 2026.
+
+- **SOC 2:** checked against the text of the 2017 Trust Services Criteria with the 2022 points of focus.
+- **NIST AI RMF:** checked against the framework text published by NIST.
+- **ISO/IEC 42001:** checked against published control lists and the [crosswalk hosted by NIST](https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf), which Microsoft wrote against the final draft of the standard.
+- **ISO/IEC 27001:** checked against published lists of the Annex A control titles.
+
+The ISO standards are sold under license, and the ISO columns have not been checked against licensed copies.
+
+**SOC 2 may change.** The AICPA has [proposed new criteria](https://www.journalofaccountancy.com/news/2026/oct/aicpa-proposes-improvements-to-soc-2-trust-services-criteria) that would renumber many of these. Comments are open until January 15, 2027. If approved, they would apply to engagements beginning on or after December 31, 2027. This template uses the 2017 criteria until new ones are final.
 
 ---
 
@@ -126,4 +158,4 @@ A starting map for audit conversations. Confirm control identifiers against the 
 
 ---
 
-*Version 1.1 · CC BY 4.0*
+*Version 1.2 · CC BY 4.0*
